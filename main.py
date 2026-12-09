@@ -11,8 +11,8 @@ Stdlib only. No network, no secrets, no input files.
 import os
 
 ENTRY = (
-    "Mom had just set down the good plates when I said it. "
-    "'Relax, it's not like Dad's new wife cooks better than you.'"
+    "Mom had just set down the good plates, Dad's new wife across from her, when I said it. "
+    "'Relax, Mom \u2014 at least hers is better than yours.'"
 )
 
 
